@@ -36,9 +36,9 @@ I design AI agents and the cloud systems that run them at scale.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Sahil-coder-30/Flight_Prep_Voice_Agent">Flight Prep Voice Agent</a></h4>
-      <p>Real-time AI air traffic control voice simulator, grounded in FAA and ICAO documents with RAG.</p>
-      <sub>LangGraph · Redis · Qdrant</sub>
+      <h4><a href="https://github.com/Sahil-coder-30/btech-hub">B.Tech Hub</a></h4>
+      <p>AI study platform for AKTU students (<a href="https://btechhub.online">btechhub.online</a>) with a 16-tool agent, hybrid syllabus &amp; circular RAG, and exam planning.</p>
+      <sub>Next.js · TypeScript · LangChain · Pinecone · Supabase</sub>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Sahil-coder-30/Pharma_Chain">PharmaChain</a></h4>
